@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Doral Slides - Multi-source document and image asset intake utility."""
 
-# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/doral-slides
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/Doral-slides
 __author__ = "Doral"
 
 import argparse

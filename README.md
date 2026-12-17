@@ -1,4 +1,4 @@
-# Doral Slides (`doral-slides`)
+# Doral Slides (`Doral-slides`)
 
 中文 | [English](./README.en.md)
 
@@ -24,7 +24,7 @@
 ## 仓库结构
 
 ```text
-doral-slides/
+Doral-slides/
 ├── skills/doral-slides/              # 可直接安装的 Agent Skill 完整目录
 │   ├── SKILL.md
 │   ├── references/
@@ -64,7 +64,7 @@ python3 skills/doral-slides/scripts/build_pptx.py examples/01-yangtze-finless-po
 将 `skills/doral-slides/` 复制到你的 Agent 技能目录（例如 `~/.agents/skills/doral-slides/` 或 `.claude/skills/doral-slides/`），或在发布到 GitHub 后通过 CLI 安装：
 
 ```bash
-npx skills add <your-github-username>/doral-slides
+npx skills add <your-github-username>/Doral-slides
 ```
 
 ## 许可与使用说明

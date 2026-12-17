@@ -1,4 +1,4 @@
-# Doral Slides (`doral-slides`)
+# Doral Slides (`Doral-slides`)
 
 English | [中文](./README.md)
 
@@ -26,7 +26,7 @@ Modular, editable-first AI presentation skill that turns documents, outlines, im
 ## Repository Structure
 
 ```text
-doral-slides/
+Doral-slides/
 ├── skills/doral-slides/              # 可直接安装的 Agent Skill 完整目录
 │   ├── SKILL.md
 │   ├── references/
@@ -66,7 +66,7 @@ python3 skills/doral-slides/scripts/build_pptx.py examples/01-yangtze-finless-po
 Copy `skills/doral-slides/` into your Agent's skills directory (for example `~/.agents/skills/doral-slides/` or `.claude/skills/doral-slides/`), or install via CLI once published on GitHub:
 
 ```bash
-npx skills add <your-github-username>/doral-slides
+npx skills add <your-github-username>/Doral-slides
 ```
 
 ## License & Usage Notice
