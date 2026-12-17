@@ -6,6 +6,8 @@ Modular, editable-first AI presentation skill that turns documents, outlines, im
 
 > 模块化、原生可编辑优先的 AI 演示文稿 Skill：支持将文档、大纲、实景图片或纯主题直接编译为原生 `.pptx`（独立可编辑文本框、带内嵌 Excel 数据的原生图表、原生表格、演讲者备注与过渡效果）。
 
+> **🧩 Compatible clients**: This skill follows the universal Agent Skills spec and works in **Trae CN, Qoder, WorkBuddy, Claude Code, Codex, Cursor** — any agent client that supports Skills. Load the `skills/<dir>/` folder (or `SKILL.md` + `references/` + `scripts/`) into your client's skills directory.
+
 ## Core Features
 
 - **User-First Override（用户意志最高优先级）**：严格锁定用户指定的演示顺序、页数、文案与图片指派；仅在未提供大纲时启用内置场景骨架。

@@ -17,6 +17,8 @@ source: https://github.com/Doral2026/Doral-slides
 
 # Doral Slides
 
+> ⚙️ Client-agnostic: works in Trae CN / Qoder / WorkBuddy / Claude Code / Codex / Cursor — any client supporting the Agent Skills spec.
+
 A decoupled, editable-first presentation skill built on a three-layer architecture: **User Constraints > Visual Theme Tokens > Scenario Skeleton**. Instead of writing brittle coordinate-heavy SVG per slide, the agent authors a clean semantic JSON blueprint (`deck.json`), validates it with a deterministic linter, and compiles it into a 100% native editable `.pptx` file.
 
 ## When to Use

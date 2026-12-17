@@ -4,6 +4,8 @@
 
 模块化、原生可编辑优先的 AI 演示文稿 Skill：支持将文档、大纲、实景图片或纯主题直接编译为原生 `.pptx`——独立可编辑文本框、带内嵌 Excel 数据的原生图表、原生表格、演讲者备注与过渡效果。
 
+> **🧩 适用客户端**：本 Skill 遵循通用 Agent Skills 规范，**Trae CN · Qoder · WorkBuddy · Claude Code · Codex · Cursor** 等任意支持 Skills 的 Agent 客户端均可使用——将本仓库 `skills/<技能目录>/`（或根目录的 `SKILL.md` + `references/` + `scripts/`）装入对应客户端的技能目录即可，安装路径细节见各客户端文档。
+
 ## 核心特性
 
 - **用户意志最高优先级**：严格锁定用户指定的演示顺序、页数、文案与图片指派；仅在未提供大纲时启用内置场景骨架。
