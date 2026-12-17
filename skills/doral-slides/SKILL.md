@@ -11,6 +11,8 @@ description: >
   redesign. Use when the user asks to create, design, redesign, or fill a PPT,
   PPTX, slide deck, pitch deck, report deck, courseware, or social-card slides,
   or mentions Doral-slides / doral-slides.
+author: Doral
+source: https://github.com/Doral2026/doral-slides
 ---
 
 # Doral Slides

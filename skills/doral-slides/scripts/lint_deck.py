@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Doral Slides - Deterministic preflight layout and contrast linter."""
 
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/doral-slides
+__author__ = "Doral"
+
 import argparse
 import json
 import sys

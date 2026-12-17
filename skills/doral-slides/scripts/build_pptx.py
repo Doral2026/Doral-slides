@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Doral Slides - Native editable PPTX renderer powered by python-pptx."""
 
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/doral-slides
+__author__ = "Doral"
+
 import argparse
 import io
 import json
@@ -852,6 +855,9 @@ def build_deck(blueprint_path: Path, out_path: Path, template_path: Optional[Pat
             notes_tf.text = str(slide_cfg["notes"])
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    prs.core_properties.author = "Doral"
+    prs.core_properties.last_modified_by = "Doral"
+    prs.core_properties.comments = "Crafted by Doral · github.com/Doral2026/doral-slides"
     prs.save(str(out_path))
     print(f"[OK] Built native PPTX ({len(slides_cfg)} slides, theme={theme_name}, canvas={W:.2f}x{H:.2f}in) -> {out_path}")
 

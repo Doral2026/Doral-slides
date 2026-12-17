@@ -73,3 +73,6 @@ npx skills add <your-github-username>/doral-slides
 
 - **Code & Skill Specifications**: Licensed under the **MIT License** (see [`LICENSE`](./LICENSE)). Free for both **personal and commercial use**, modification, and redistribution, with copyright notice retained and provided "as is" without warranty.
 - **Example Assets**: All figures in `examples/` are simulated demonstration data, and bundled photos (`porpoise_hero.jpg`, `retreat_hero.jpg`) are AI-generated illustrative images for demo purposes only. Replace with verified data and licensed photography for production or commercial publications.
+
+<!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
+<p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>
