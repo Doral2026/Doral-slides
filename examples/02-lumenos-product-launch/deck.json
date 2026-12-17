@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "LumenOS 2.0：端侧多模态 AI 助手发布",
+    "subtitle": "毫秒级离线响应 · 隐私零上传 · 全场景设备协同",
+    "author": "Lumen Labs 产品发布团队（虚构演示）",
+    "date": "2026-12",
+    "lang": "zh-CN",
+    "canvas": "16:9",
+    "scenario": "product_launch",
+    "theme": "midnight_tech",
+    "footer_text": "LumenOS 2.0 产品发布演示 · Doral Slides（暗夜科技风）"
+  },
+  "slides": [
+    {
+      "id": "s01",
+      "layout": "cover",
+      "polarity": "dark",
+      "kicker": "PRODUCT LAUNCH · 2026",
+      "title": "LumenOS 2.0\n端侧多模态 AI 助手",
+      "subtitle": "把 120 毫秒实时语音与视觉理解装进本地芯片，无需云端往返",
+      "notes": "欢迎来到 LumenOS 2.0 产品发布演示。本套演示采用 Doral Slides 的暗夜科技主题（midnight_tech），展示产品发布与科技路演场景的暗色视觉风格。",
+      "content": {
+        "badge_value": "120ms",
+        "badge_label": "端侧首字响应延迟",
+        "meta_line": "Lumen Labs 虚构示例发布会  |  2026 年 12 月"
+      }
+    },
+    {
+      "id": "s02",
+      "layout": "statement",
+      "polarity": "dark",
+      "kicker": "WHY ON-DEVICE NOW",
+      "title": "真正的个人助理，不该把你的每一次对话都发往云端",
+      "notes": "用极简大字宣言页定调：云端 AI 存在延迟抖动、断网失效与隐私焦虑，端侧推理正在成为新一代交互基础设施。",
+      "content": {
+        "quote": "“真正的个人助理，\n不该把你的每一次对话都发往云端。”",
+        "attribution": "LumenOS 2.0 核心设计信条 · 隐私优先 · 离线可用"
+      }
+    },
+    {
+      "id": "s03",
+      "layout": "kpi_trio",
+      "polarity": "dark",
+      "kicker": "01 · 核心性能突破",
+      "title": "三大硬件协同指标，重新定义端侧交互流畅度",
+      "notes": "三组核心模拟实测指标：端侧首字延迟压低至 120ms、4-bit 量化后显存占用仅 2.8GB、离线多模态意图识别准确率达 96.4%。",
+      "content": {
+        "metrics": [
+          {
+            "label": "端侧首字响应延迟",
+            "value": "120 ms",
+            "detail": "相比云端往返平均 680ms 提速 5.6 倍，语音打断与追问零卡顿。",
+            "tag": "NPU 原生算子加速（模拟）",
+            "accent": "accent"
+          },
+          {
+            "label": "常驻内存占用",
+            "value": "2.8 GB",
+            "detail": "自研混合精度压缩内核，主流手机与轻薄本均可后台无感驻留。",
+            "tag": "4-bit 混合量化",
+            "accent": "success"
+          },
+          {
+            "label": "离线意图准确率",
+            "value": "96.4%",
+            "detail": "支持弱网、航班与地下车库环境下完成日程、翻译与屏幕理解。",
+            "tag": "无网可用 · 隐私不出端",
+            "accent": "accent"
+          }
+        ],
+        "takeaway_title": "架构突破：端云无缝分级调度",
+        "takeaway_body": "日常 85% 的高频操作在本地芯片瞬间完成；仅在需要全网深度检索时，经用户授权后加密路由至云端大模型。"
+      }
+    },
+    {
+      "id": "s04",
+      "layout": "chart_with_insights",
+      "polarity": "light",
+      "kicker": "02 · 实测基准对比（模拟）",
+      "title": "四大高频场景响应耗时：LumenOS 2.0 全面领先云端方案",
+      "notes": "本页切换为浅色高对比画布呈现原生双系列柱状图，对比端侧 LumenOS 2.0 与传统云端 API 在语音转写、屏幕摘要、会议纪要和即时翻译四个场景的毫秒级延迟。",
+      "content": {
+        "chart": {
+          "type": "column",
+          "title": "高频交互场景端到端响应耗时对比（ms，越低越好）",
+          "categories": ["语音指令", "屏幕摘要", "实时翻译", "日程提取"],
+          "series": [
+            { "name": "传统云端方案 (ms)", "values": [680, 920, 740, 810] },
+            { "name": "LumenOS 2.0 端侧 (ms)", "values": [120, 195, 145, 160] }
+          ]
+        },
+        "insights": [
+          {
+            "title": "平均响应提速",
+            "value": "5.1×",
+            "detail": "消除网络握手与排队抖动，弱网环境下优势扩大至 8 倍以上。",
+            "highlight": true
+          },
+          {
+            "title": "单设备年省云端算力",
+            "value": "-72%",
+            "detail": "高频轻任务全部本地消化，显著降低企业部署 Token 账单。",
+            "highlight": false
+          }
+        ],
+        "footnote": "注：模拟实验室基准测试数据；双击柱状图可在 PowerPoint 内直接编辑原始数值。"
+      }
+    },
+    {
+      "id": "s05",
+      "layout": "two_column",
+      "polarity": "dark",
+      "kicker": "03 · 架构与隐私对比",
+      "title": "为什么企业与个人都在转向端侧优先架构？",
+      "notes": "左右双栏对比传统云端助手与 LumenOS 2.0 在数据合规、离线可靠性与长期边际成本上的根本区别。",
+      "content": {
+        "left": {
+          "title": "传统纯云端 AI 助手",
+          "highlight": false,
+          "bullets": [
+            "所有屏幕截图与语音流需上传第三方服务器",
+            "弱网、飞行模式或高峰期容易超时卡顿",
+            "按调用次数持续计费，高频使用成本线性攀升",
+            "企业敏感文档与代码难以通过内部合规审查"
+          ]
+        },
+        "right": {
+          "title": "LumenOS 2.0 端侧优先引擎",
+          "highlight": true,
+          "bullets": [
+            "本地芯片直接推理，敏感对话与文件零离机",
+            "100% 离线可用，毫秒级语音打断与实时字幕",
+            "一次集成、高频免费调用，大幅摊薄算力开支",
+            "提供企业级策略开关，可控审计每一条外联请求"
+          ]
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "layout": "roadmap",
+      "polarity": "light",
+      "kicker": "04 · 2027 商业化与生态路线",
+      "title": "三阶段推进端侧开发者生态与跨终端协同",
+      "notes": "最后给出 2027 年三个季度的发布与生态落地节奏：Q1 面向开发者开放 SDK，Q2 覆盖 PC 与手机跨端接力，Q3 启动企业私有化部署方案。",
+      "content": {
+        "phases": [
+          {
+            "label": "2027 Q1",
+            "title": "开发者 SDK 公测",
+            "bullets": [
+              "开放 C++/Swift/Python 端侧推理接口",
+              "发布 12 个常用垂直领域轻量化插件",
+              "上线本地隐私沙盒调试工具"
+            ]
+          },
+          {
+            "label": "2027 Q2",
+            "title": "多终端无缝协同",
+            "bullets": [
+              "打通手机、平板与桌面端上下文接力",
+              "推出低功耗耳机实时同传模式",
+              "支持本地个人知识库增量索引"
+            ]
+          },
+          {
+            "label": "2027 Q3",
+            "title": "企业版规模化交付",
+            "bullets": [
+              "提供金融与研发团队离线合规套件",
+              "支持企业自研 LoRA 模型热加载",
+              "建立硬件芯片厂商联合认证计划"
+            ]
+          }
+        ],
+        "principles_title": "LumenOS 生态承诺",
+        "principles": [
+          { "title": "隐私默认开启", "detail": "本地处理是默认路径，任何上云均需显式授权。" },
+          { "title": "硬件开放兼容", "detail": "不绑定单一芯片，主流 NPU 与 GPU 均可平滑运行。" },
+          { "title": "开发者零分成", "detail": "社区插件市场不抽取端侧推理调用抽成。" }
+        ]
+      }
+    }
+  ]
+}
