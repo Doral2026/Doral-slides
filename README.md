@@ -19,9 +19,15 @@
 
 | 示例目录 | 场景 | 视觉主题 | 亮点 |
 |---|---|---|---|
-| `examples/01-yangtze-finless-porpoise/` | 行业 / 生态观察报告 | `institutional_emerald`（深翠绿） | 7 页；带 Excel 数据的原生图表、原生表格、全幅野生动物实景照片 |
+| `examples/01-yangtze-finless-porpoise/` | 行业 / 生态观察报告 | `institutional_emerald`（深翠绿） | 7 页；带 Excel 数据的原生图表、原生表格、图形化生态封面 |
 | `examples/02-lumenos-product-launch/` | 产品发布 / 科技宣讲 | `midnight_tech`（暗夜科技） | 6 页；暗色优先节奏、多系列时延图表、双栏架构页 |
-| `examples/03-qiyun-brand-book/` | 精品品牌展示 | `warm_editorial`（暖纸杂志画报） | 5 页；暖纸杂志配色、实景图优先分栏、四季四联卡片 |
+| `examples/03-qiyun-brand-book/` | 精品品牌展示 | `warm_editorial`（暖纸杂志画报） | 5 页；暖纸杂志配色、图形化分栏版式、四季四联卡片 |
+
+### 成品预览
+
+| 长江江豚生态观察 | LumenOS 产品发布 | 栖云山舍品牌手册 |
+|:---:|:---:|:---:|
+| <img src="examples/01-yangtze-finless-porpoise/preview.png" width="420"> | <img src="examples/02-lumenos-product-launch/preview.png" width="420"> | <img src="examples/03-qiyun-brand-book/preview.png" width="420"> |
 
 ## 仓库结构
 
@@ -72,7 +78,7 @@ npx skills add <your-github-username>/Doral-slides
 ## 许可与使用说明
 
 - **代码与 Skill 规范**：基于 **MIT License** 发布（见 [`LICENSE`](./LICENSE)）。可自由用于**个人与商业**用途，允许修改与再分发，只需保留版权声明，并按“原样”提供、不附带任何担保。
-- **示例素材**：`examples/` 中的全部数据均为模拟演示数据，随附照片（`porpoise_hero.jpg`、`retreat_hero.jpg`）为 AI 生成的示意图片，仅用于演示。用于生产或商业发布时，请替换为经核实的数据与已获授权的摄影素材。
+- **示例素材**：`examples/` 中的全部数据与文案均为模拟演示数据，仅用于演示。用于生产或商业发布时，请替换为经核实的数据与已获授权的素材。
 
 <!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
 <p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>

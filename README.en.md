@@ -21,9 +21,15 @@ Modular, editable-first AI presentation skill that turns documents, outlines, im
 
 | Example Directory | Scenario | Visual Theme | Highlights |
 |---|---|---|---|
-| `examples/01-yangtze-finless-porpoise/` | Industry / Ecology Report | `institutional_emerald`（深翠绿） | 7 slides, native chart with Excel data, native table, full-bleed wildlife photo |
+| `examples/01-yangtze-finless-porpoise/` | Industry / Ecology Report | `institutional_emerald`（深翠绿） | 7 slides, native chart with Excel data, native table, graphic emerald cover |
 | `examples/02-lumenos-product-launch/` | Product Launch / Tech Pitch | `midnight_tech`（暗夜科技） | 6 slides, dark-first cadence, multi-series latency chart, two-column architecture |
-| `examples/03-qiyun-brand-book/` | Boutique Brand Showcase | `warm_editorial`（暖纸杂志画报） | 5 slides, warm editorial palette, asset-first photography split, seasonal quad cards |
+| `examples/03-qiyun-brand-book/` | Boutique Brand Showcase | `warm_editorial`（暖纸杂志画报） | 5 slides, warm editorial palette, graphic split panel, seasonal quad cards |
+
+### Rendered Previews
+
+| Yangtze Finless Porpoise Report | LumenOS Product Launch | Qiyun Brand Book |
+|:---:|:---:|:---:|
+| <img src="examples/01-yangtze-finless-porpoise/preview.png" width="420"> | <img src="examples/02-lumenos-product-launch/preview.png" width="420"> | <img src="examples/03-qiyun-brand-book/preview.png" width="420"> |
 
 ## Repository Structure
 
@@ -74,7 +80,7 @@ npx skills add <your-github-username>/Doral-slides
 ## License & Usage Notice
 
 - **Code & Skill Specifications**: Licensed under the **MIT License** (see [`LICENSE`](./LICENSE)). Free for both **personal and commercial use**, modification, and redistribution, with copyright notice retained and provided "as is" without warranty.
-- **Example Assets**: All figures in `examples/` are simulated demonstration data, and bundled photos (`porpoise_hero.jpg`, `retreat_hero.jpg`) are AI-generated illustrative images for demo purposes only. Replace with verified data and licensed photography for production or commercial publications.
+- **Example Assets**: All figures and copy in `examples/` are simulated demonstration data for demo purposes only. Replace with verified data and licensed assets for production or commercial publications.
 
 <!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
 <p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>
