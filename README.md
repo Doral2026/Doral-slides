@@ -1,5 +1,7 @@
 # Doral Slides (`Doral-slides`)
 
+**One prompt → fully editable PowerPoint (.pptx): modular layout, theme & charts, rendered by python-pptx.**
+
 中文 | [English](./README.en.md)
 
 模块化、原生可编辑优先的 AI 演示文稿 Skill：支持将文档、大纲、实景图片或纯主题直接编译为原生 `.pptx`——独立可编辑文本框、带内嵌 Excel 数据的原生图表、原生表格、演讲者备注与过渡效果。
